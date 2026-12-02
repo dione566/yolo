@@ -1,9 +1,10 @@
 [
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123EBA4]\u002B0x620",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x124ED70]\u002B0x38\u002B0x620",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19131300,
+    "ModuleOffset": 19197296,
     "Offsets": [
+      56,
       1568
     ],
     "IsFrozen": true,
@@ -12,13 +13,15 @@
     "Description": "azul1",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123EBA4]\u002B0x630",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x124ED70]\u002B0x38\u002B0x630",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19131300,
+    "ModuleOffset": 19197296,
     "Offsets": [
+      56,
       1584
     ],
     "IsFrozen": true,
@@ -27,13 +30,15 @@
     "Description": "azul2",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123EBA4]\u002B0x640",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x124ED70]\u002B0x38\u002B0x640",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19131300,
+    "ModuleOffset": 19197296,
     "Offsets": [
+      56,
       1600
     ],
     "IsFrozen": true,
@@ -42,13 +47,15 @@
     "Description": "azul3",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123EBA4]\u002B0x650",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x124ED70]\u002B0x38\u002B0x650",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19131300,
+    "ModuleOffset": 19197296,
     "Offsets": [
+      56,
       1616
     ],
     "IsFrozen": true,
@@ -57,13 +64,15 @@
     "Description": "azul4",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123EBA4]\u002B0x660",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x124ED70]\u002B0x38\u002B0x660",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19131300,
+    "ModuleOffset": 19197296,
     "Offsets": [
+      56,
       1632
     ],
     "IsFrozen": true,
@@ -72,13 +81,15 @@
     "Description": "azul5",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123EBA4]\u002B0x670",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x124ED70]\u002B0x38\u002B0x670",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19131300,
+    "ModuleOffset": 19197296,
     "Offsets": [
+      56,
       1648
     ],
     "IsFrozen": true,
@@ -87,13 +98,15 @@
     "Description": "azul6",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123EBA4]\u002B0x680",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x124ED70]\u002B0x38\u002B0x680",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19131300,
+    "ModuleOffset": 19197296,
     "Offsets": [
+      56,
       1664
     ],
     "IsFrozen": true,
@@ -102,13 +115,15 @@
     "Description": "azul7",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123EBA4]\u002B0x690",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x124ED70]\u002B0x38\u002B0x690",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19131300,
+    "ModuleOffset": 19197296,
     "Offsets": [
+      56,
       1680
     ],
     "IsFrozen": true,
@@ -117,165 +132,143 @@
     "Description": "azul8",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123EBA4]\u002B0x6100",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x1244F90]\u002B0x38\u002B0x618",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19131300,
-    "Offsets": [
-      24832
-    ],
-    "IsFrozen": true,
-    "FrozenValue": 256,
-    "NewValue": "256",
-    "Description": "azul9",
-    "IsProtected": true,
-    "IsInt": true,
-    "OverrideAddressValue": null
-  },
-  {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123DEC0]\u002B0x38\u002B0x618",
-    "Module": "pointblank.exe",
-    "ModuleOffset": 19128000,
+    "ModuleOffset": 19156880,
     "Offsets": [
       56,
       1560
     ],
     "IsFrozen": true,
-    "FrozenValue": null,
+    "FrozenValue": 256,
     "NewValue": "256",
     "Description": "red1",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123DEC0]\u002B0x38\u002B0x628",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x1244F90]\u002B0x38\u002B0x628",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19128000,
+    "ModuleOffset": 19156880,
     "Offsets": [
       56,
       1576
     ],
     "IsFrozen": true,
-    "FrozenValue": 256,
+    "FrozenValue": null,
     "NewValue": "256",
     "Description": "red2",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123DEC0]\u002B0x38\u002B0x638",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x1244F90]\u002B0x38\u002B0x638",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19128000,
+    "ModuleOffset": 19156880,
     "Offsets": [
       56,
       1592
     ],
     "IsFrozen": true,
-    "FrozenValue": 256,
+    "FrozenValue": null,
     "NewValue": "256",
     "Description": "red3",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123DEC0]\u002B0x38\u002B0x648",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x1244F90]\u002B0x38\u002B0x648",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19128000,
+    "ModuleOffset": 19156880,
     "Offsets": [
       56,
       1608
     ],
     "IsFrozen": true,
-    "FrozenValue": 256,
+    "FrozenValue": null,
     "NewValue": "256",
     "Description": "red4",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123DEC0]\u002B0x38\u002B0x658",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x1244F90]\u002B0x38\u002B0x658",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19128000,
+    "ModuleOffset": 19156880,
     "Offsets": [
       56,
       1624
     ],
     "IsFrozen": true,
-    "FrozenValue": 256,
+    "FrozenValue": null,
     "NewValue": "256",
     "Description": "red5",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123DEC0]\u002B0x38\u002B0x668",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x1244F90]\u002B0x38\u002B0x668",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19128000,
+    "ModuleOffset": 19156880,
     "Offsets": [
       56,
       1640
     ],
     "IsFrozen": true,
-    "FrozenValue": 256,
+    "FrozenValue": null,
     "NewValue": "256",
     "Description": "red6",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123DEC0]\u002B0x38\u002B0x678",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x1244F90]\u002B0x38\u002B0x678",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19128000,
+    "ModuleOffset": 19156880,
     "Offsets": [
       56,
       1656
     ],
     "IsFrozen": true,
-    "FrozenValue": 256,
+    "FrozenValue": null,
     "NewValue": "256",
     "Description": "red7",
     "IsProtected": true,
     "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   },
   {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123DEC0]\u002B0x38\u002B0x688",
+    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x1244F90]\u002B0x38\u002B0x688",
     "Module": "pointblank.exe",
-    "ModuleOffset": 19128000,
+    "ModuleOffset": 19156880,
     "Offsets": [
       56,
       1672
     ],
     "IsFrozen": true,
-    "FrozenValue": 256,
+    "FrozenValue": null,
     "NewValue": "256",
     "Description": "red8",
     "IsProtected": true,
     "IsInt": true,
-    "OverrideAddressValue": null
-  },
-  {
-    "ChainString": "[\u0022pointblank.exe\u0022\u002B0x123DEC0]\u002B0x38\u002B0x698",
-    "Module": "pointblank.exe",
-    "ModuleOffset": 19128000,
-    "Offsets": [
-      56,
-      1688
-    ],
-    "IsFrozen": true,
-    "FrozenValue": 256,
-    "NewValue": "256",
-    "Description": "red9",
-    "IsProtected": true,
-    "IsInt": true,
+    "Type": 1,
     "OverrideAddressValue": null
   }
 ]
